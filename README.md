@@ -95,146 +95,104 @@ class ArchitAnand:
 
 ## `03 // FLAGSHIP AI, ML & FINE-TUNING PROJECTS`
 
+<!-- AUTO-PROJECTS-START -->
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧬 **Finetuned T5-small for Text Summarization**
-<img src="https://img.shields.io/badge/LoRA_%2F_PEFT-00F5D4?style=flat-square&logo=huggingface&logoColor=000" /> <img src="https://img.shields.io/badge/T5--small-38BDF8?style=flat-square" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/github/stars/architanand8986/Finetuned-T5-small-for-Text-Summarization?style=flat-square&color=FBBF24" />
+### 🚀 **Image-Classification-Model-using-CNN**
+<img src="https://img.shields.io/github/stars/architanand8986/Image-Classification-Model-using-CNN?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/Jupyter Notebook-featured?style=flat-square" alt="Jupyter Notebook" />
 
-Parameter-efficient abstractive summarization fine-tuning **`T5-small`** with **Low-Rank Adaptation (LoRA)** to slash trainable parameters and memory overhead while keeping adapter-only inference fast.
+This repository contains the implementation of an image classification model for the CIFAR-10 dataset using PyTorch. The model is built using Convolutional Neural Networks (CNNs) and utilizes data augmentation, learning …
 
-| Metric | Score |
-|:---|:---:|
-| **ROUGE-1** | `34.02` |
-| **ROUGE-2** | `14.61` |
-| **ROUGE-L** | `24.86` |
+🔗 [**View Repository**](https://github.com/architanand8986/Image-Classification-Model-using-CNN)
 
-<details>
-<summary><b>Architecture & Deployment</b></summary>
 
-- Built with **Hugging Face `transformers`**, **`peft`**, **`accelerate`**, **`datasets`**, and **`evaluate`**
-- Lightweight LoRA adapter weights (`t5-lora-summarization`) loaded cleanly via `inference.py`
-- Deployed interactively on Streamlit Cloud
+</td><td width="50%" valign="top">
 
-</details>
+### 🚀 **Finetuned-T5-small-for-Text-Summarization**
+<img src="https://img.shields.io/github/stars/architanand8986/Finetuned-T5-small-for-Text-Summarization?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/Jupyter Notebook-featured?style=flat-square" alt="Jupyter Notebook" />
 
-🔗 [**Repository**](https://github.com/architanand8986/Finetuned-T5-small-for-Text-Summarization) &nbsp;•&nbsp; 🚀 [**Live Streamlit App**](https://finetuned-t5-small-for-text-summarization-avaz6v29rrkn4bctyjs4.streamlit.app/)
+This project focuses on abstractive text summarization using the T5 Transformer architecture enhanced with LoRA (Low-Rank Adaptation) to minimize training time and resource usage.
 
-</td>
-<td width="50%" valign="top">
+🔗 [**View Repository**](https://github.com/architanand8986/Finetuned-T5-small-for-Text-Summarization)
 
-### 📚 **PDFTalk — Conversational RAG (LangChain)**
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/ChromaDB-A78BFA?style=flat-square" /> <img src="https://img.shields.io/badge/Groq_LLM-F472B6?style=flat-square" /> <img src="https://img.shields.io/github/stars/architanand8986/PDFTalk-Conversational-RAG-using-Langchain?style=flat-square&color=FBBF24" />
-
-Multi-document **Conversational Retrieval-Augmented Generation (RAG)** system enabling real-time Q&A across uploaded PDFs with persistent per-session conversation memory.
-
-- 📄 **Ingestion:** Multi-PDF parsing, recursive chunking & vector indexing
-- 🧠 **Retrieval:** **HuggingFace Embeddings** + **ChromaDB** semantic store
-- ⚡ **Inference:** Ultra-low-latency generation via **Groq API** + **Streamlit** UI
-
-<details>
-<summary><b>Pipeline Flow</b></summary>
-
-1. Upload one or more PDFs in Streamlit
-2. Embed & index chunks into ChromaDB
-3. History-aware retriever reformulates follow-up questions with chat context
-4. Groq LLM synthesizes grounded answers
-
-</details>
-
-🔗 [**Repository**](https://github.com/architanand8986/PDFTalk-Conversational-RAG-using-Langchain) &nbsp;•&nbsp; 🚀 [**Live Streamlit App**](https://pdftalk-conversational-rag-using-langchain-8pyyc7gkupynhn9znzl.streamlit.app/)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### ☁️ **AI-Based Cloud Resource Auto-Scaling System**
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img src="https://img.shields.io/github/stars/architanand8986/AI-Based-Cloud-Resource-Auto-Scaling-System?style=flat-square&color=FBBF24" />
+### 🚀 **PDFTalk-Conversational-RAG-using-Langchain**
+<img src="https://img.shields.io/github/stars/architanand8986/PDFTalk-Conversational-RAG-using-Langchain?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/Python-featured?style=flat-square" alt="Python" />
 
-Proactive AI-driven cloud scheduler forecasting server CPU utilization across a **10-minute sliding window at 1-minute intervals** to trigger dynamic scale-up/scale-down policies.
+This repository implements a Conversational Retrieval-Augmented Generation (RAG) model with PDF document uploads and chat history tracking using Streamlit for the web interface. It enables users to interact with uploaded…
 
-- 📈 **Predictive Core:** Trained on historical + real-time telemetry (`PyTorch`, `scikit-learn`, `psutil`)
-- 🐳 **Containerized:** Separate Docker images for server & AI predictor hosted on Docker Hub
-- ☸️ **Orchestration:** Live dynamic scaling on a Kubernetes cluster
+🔗 [**View Repository**](https://github.com/architanand8986/PDFTalk-Conversational-RAG-using-Langchain)
 
-🔗 [**Repository**](https://github.com/architanand8986/AI-Based-Cloud-Resource-Auto-Scaling-System)
 
-</td>
-<td width="50%" valign="top">
+</td><td width="50%" valign="top">
 
-### 🧠 **Pdf_chat — Full-Stack RAG Web Platform**
-<img src="https://img.shields.io/badge/Django_4.2-092E20?style=flat-square&logo=django&logoColor=white" /> <img src="https://img.shields.io/badge/FAISS-00F5D4?style=flat-square" /> <img src="https://img.shields.io/badge/Groq_Llama3-F472B6?style=flat-square" /> <img src="https://img.shields.io/github/stars/architanand8986/Pdf_chat?style=flat-square&color=FBBF24" />
+### 🚀 **AutoML-WebLab**
+<img src="https://img.shields.io/github/stars/architanand8986/AutoML-WebLab?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/Python-featured?style=flat-square" alt="Python" />
 
-Production-structured **Django + RAG** web application for uploading, managing, and chatting with PDF documents using **FAISS** vector search and **Groq (`llama3` / Mixtral)**.
+This project combines the power of Django for backend hosting and Bootstrap for a responsive frontend, creating a seamless platform for deploying and interacting with AI/ML models. Users can upload datasets, train machin…
 
-- 🔍 **Vector Search:** `sentence-transformers` embeddings indexed with **FAISS**
-- 🗄️ **Backend & Auth:** Django 4.2 + SQLite document status & chat persistence
-- 🎨 **Frontend:** Responsive Bootstrap 5 real-time chat interface
+🔗 [**View Repository**](https://github.com/architanand8986/AutoML-WebLab)
 
-🔗 [**Repository**](https://github.com/architanand8986/Pdf_chat)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 👁️ **CIFAR-10 Image Classification CNN**
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/CNN-38BDF8?style=flat-square" /> <img src="https://img.shields.io/badge/Test_Acc-83%25-00F5D4?style=flat-square" /> <img src="https://img.shields.io/github/stars/architanand8986/Image-Classification-Model-using-CNN?style=flat-square&color=FBBF24" />
+### 🚀 **AI-Based-Cloud-Resource-Auto-Scaling-System**
+<img src="https://img.shields.io/github/stars/architanand8986/AI-Based-Cloud-Resource-Auto-Scaling-System?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/Python-featured?style=flat-square" alt="Python" />
 
-Deep Convolutional Neural Network trained on **60,000 CIFAR-10 images** across 10 classes using modern regularization and dynamic scheduling.
+This project deploys an AI-driven cloud resource auto-scheduler designed to predict server CPU usage on a cloud environment and dynamically adjust resource allocation.
 
-- 🎨 **Augmentation:** `TrivialAugmentWide` to combat overfitting
-- 📉 **Optimization:** Adam (`lr=0.001`), `ReduceLROnPlateau` & Early Stopping
-- 📊 **Results:** `78%` Train Accuracy → **`83%` Test Accuracy** + Confusion Matrix analysis
+🔗 [**View Repository**](https://github.com/architanand8986/AI-Based-Cloud-Resource-Auto-Scaling-System)
 
-🔗 [**Repository**](https://github.com/architanand8986/Image-Classification-Model-using-CNN)
 
-</td>
-<td width="50%" valign="top">
+</td><td width="50%" valign="top">
 
-### 🔢 **MNIST Digit Recognition — ANN vs CNN**
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/ANN-91%25-94A3B8?style=flat-square" /> <img src="https://img.shields.io/badge/CNN-98%25-00F5D4?style=flat-square" /> <img src="https://img.shields.io/github/stars/architanand8986/MNIST-Handwritten-Digit-Recognition?style=flat-square&color=FBBF24" />
+### 🚀 **MNIST-Handwritten-Digit-Recognition**
+<img src="https://img.shields.io/github/stars/architanand8986/MNIST-Handwritten-Digit-Recognition?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/Jupyter Notebook-featured?style=flat-square" alt="Jupyter Notebook" />
 
-Controlled comparative deep learning benchmark on **70,000 MNIST handwritten digit images** evaluating spatial feature extraction.
+This project implements a handwritten digit recognition model using PyTorch, showcasing two architectures: an Artificial Neural Network (ANN) and a Convolutional Neural Network (CNN). The models are trained on the MNIST …
 
-- 🧪 **ANN Baseline:** `91%` accuracy
-- 🏆 **CNN Architecture:** **`98%` accuracy** (+7% gain via convolutional spatial invariance)
-- 🔬 Evaluated with `torchmetrics`, `mlxtend`, and side-by-side Confusion Matrices
+🔗 [**View Repository**](https://github.com/architanand8986/MNIST-Handwritten-Digit-Recognition)
 
-🔗 [**Repository**](https://github.com/architanand8986/MNIST-Handwritten-Digit-Recognition)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ **AutoML-WebLab (Django + scikit-learn)**
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" /> <img src="https://img.shields.io/github/stars/architanand8986/AutoML-WebLab?style=flat-square&color=FBBF24" />
+### 🚀 **My-Portfolio**
+<img src="https://img.shields.io/github/stars/architanand8986/My-Portfolio?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/JavaScript-featured?style=flat-square" alt="JavaScript" />
 
-No-code **AutoML web workbench** allowing users to upload CSV datasets, train ML models (Linear/Logistic Regression, Decision Tree, SVM), inspect live evaluation metrics, and download trained artifacts.
+No description available
 
-🔗 [**Repository**](https://github.com/architanand8986/AutoML-WebLab)
+🔗 [**View Repository**](https://github.com/architanand8986/My-Portfolio)
 
-</td>
-<td width="50%" valign="top">
 
-### ⚡ **LLM Chat & VocalFlow Voice-AI**
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=000" /> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" /> <img src="https://img.shields.io/badge/Deepgram_ASR-13EF93?style=flat-square" /> <img src="https://img.shields.io/badge/Groq_SDK-F472B6?style=flat-square" />
+</td><td width="50%" valign="top">
 
-Two high-speed AI interfaces powered by **Groq LPU**:
-- 💬 **LLM Chat:** Streaming multi-model React + Tailwind + Vite chat UI with persistent history — [**Live on Vercel**](https://llm-chat-mu.vercel.app/)
-- 🎙️ **VocalFlow-Windows:** System-tray dictation app using **Deepgram WebSocket streaming ASR** + **Groq post-processing** (code-mix Hinglish/Tanglish transliteration, grammar & translation)
+### 🚀 **Pdf_chat**
+<img src="https://img.shields.io/github/stars/architanand8986/Pdf_chat?style=flat-square&color=FBBF24" alt="Stars" /> <img src="https://img.shields.io/badge/Python-featured?style=flat-square" alt="Python" />
 
-🔗 [**LLM Chat**](https://github.com/architanand8986/llm_chat) &nbsp;•&nbsp; 🔗 [**VocalFlow-Windows**](https://github.com/architanand8986/VocalFlow-Windows)
+No description available
+
+🔗 [**View Repository**](https://github.com/architanand8986/Pdf_chat)
+
 
 </td>
 </tr>
 </table>
+
+<!-- AUTO-PROJECTS-END -->
 
 <details>
 <summary><b>🗂️ More Projects — Agents, NLP, Algorithms & Full-Stack (Click to Expand)</b></summary>
