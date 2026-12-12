@@ -347,6 +347,6 @@ If you're building with **LLMs, Fine-Tuning, RAG, Computer Vision, or Cloud-Nati
 
 <br /><br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B4B,100:00F5D4&height=120&section=footer&text=Built%20by%20Archit%20Anand%20%E2%80%A2%20AI%2FML%20%26%20Systems&fontSize=16&fontColor=E2E8F0&fontAlignY=72&animation=twinkling" width="100%" alt="Animated Wave Footer" />
+<img src="./assets/wave-footer.svg" width="100%" alt="Animated Wave Footer" />
 
 </div>

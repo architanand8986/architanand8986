@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Animated wave footer — Built by Archit Anand">
+  <defs>
+    <linearGradient id="wave1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="wave2Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.3" />
+    </linearGradient>
+    <linearGradient id="wave3Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.25" />
+    </linearGradient>
+    <style>
+      .star { opacity: 0.6; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="150" fill="#070B14" />
+
+  <!-- Layered waving bands -->
+  <path d="M 0 100 Q 300 70 600 100 T 1200 100 V 150 H 0 Z" fill="url(#wave1Grad)">
+    <animate attributeName="d" values="
+      M 0 100 Q 300 70 600 100 T 1200 100 V 150 H 0 Z;
+      M 0 100 Q 300 85 600 100 T 1200 100 V 150 H 0 Z;
+      M 0 100 Q 300 70 600 100 T 1200 100 V 150 H 0 Z" dur="6s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 95 Q 300 65 600 95 T 1200 95 V 150 H 0 Z" fill="url(#wave2Grad)">
+    <animate attributeName="d" values="
+      M 0 95 Q 300 65 600 95 T 1200 95 V 150 H 0 Z;
+      M 0 95 Q 300 80 600 95 T 1200 95 V 150 H 0 Z;
+      M 0 95 Q 300 65 600 95 T 1200 95 V 150 H 0 Z" dur="7.5s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 90 Q 300 60 600 90 T 1200 90 V 150 H 0 Z" fill="url(#wave3Grad)">
+    <animate attributeName="d" values="
+      M 0 90 Q 300 60 600 90 T 1200 90 V 150 H 0 Z;
+      M 0 90 Q 300 75 600 90 T 1200 90 V 150 H 0 Z;
+      M 0 90 Q 300 60 600 90 T 1200 90 V 150 H 0 Z" dur="9s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Twinkling stars -->
+  <g class="star">
+    <circle cx="120" cy="30" r="2" fill="#00F5D4">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="340" cy="18" r="2.5" fill="#A78BFA">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="560" cy="34" r="2" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="780" cy="22" r="2.5" fill="#00F5D4">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="940" cy="28" r="2" fill="#A78BFA">
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="20" r="2" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Attribution -->
+  <text x="600" y="122" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#00F5D4" letter-spacing="1">Built by Archit Anand</text>
+  <text x="600" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748B" letter-spacing="1">AI/ML &amp; Systems  •  architanand8986</text>
+</svg>
