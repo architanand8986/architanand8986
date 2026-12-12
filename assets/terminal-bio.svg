@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Archit Anand Terminal Neofetch Profile">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E17" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .cursor { animation: cursorBlink 1s steps(2, start) infinite; }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="8" y="8" width="1184" height="334" rx="14" fill="url(#termBg)" stroke="#1F2937" stroke-width="1.5" />
+
+  <!-- Title Bar -->
+  <path d="M 8 22 Q 8 8 22 8 L 1178 8 Q 1192 8 1192 22 L 1192 44 L 8 44 Z" fill="#0F172A" />
+  <line x1="8" y1="44" x2="1192" y2="44" stroke="#1E293B" stroke-width="1" />
+  <circle cx="32" cy="26" r="6" fill="#FF5F56" />
+  <circle cx="52" cy="26" r="6" fill="#FFBD2E" />
+  <circle cx="72" cy="26" r="6" fill="#27C93F" />
+  <text x="600" y="30" text-anchor="middle" class="mono" font-size="12.5" fill="#94A3B8">archit@neural-lab: ~/architanand8986 — zsh (120x35)</text>
+
+  <!-- Prompt Line -->
+  <text x="30" y="74" class="mono" font-size="14" fill="#00F5D4">archit@ml-lab</text>
+  <text x="142" y="74" class="mono" font-size="14" fill="#64748B">:</text>
+  <text x="154" y="74" class="mono" font-size="14" fill="#A78BFA">~/profile</text>
+  <text x="234" y="74" class="mono" font-size="14" fill="#64748B">$</text>
+  <text x="250" y="74" class="mono" font-size="14" fill="#F8FAFC">neofetch --archit --ml-spec</text>
+
+  <!-- Left Pane: Crisp ASCII Art Monogram -->
+  <g transform="translate(34, 102)" filter="url(#softGlow)">
+    <rect x="-8" y="-10" width="406" height="206" rx="10" fill="#070B12" stroke="#1E293B" stroke-width="1" />
+    <text x="12" y="20" class="mono" font-size="13" font-weight="700" fill="url(#asciiGrad)" xml:space="preserve">  █████╗ ██████╗  ██████╗██╗  ██╗██╗████████╗</text>
+    <text x="12" y="38" class="mono" font-size="13" font-weight="700" fill="url(#asciiGrad)" xml:space="preserve"> ██╔══██╗██╔══██╗██╔════╝██║  ██║██║╚══██╔══╝</text>
+    <text x="12" y="56" class="mono" font-size="13" font-weight="700" fill="url(#asciiGrad)" xml:space="preserve"> ███████║██████╔╝██║     ███████║██║   ██║   </text>
+    <text x="12" y="74" class="mono" font-size="13" font-weight="700" fill="url(#asciiGrad)" xml:space="preserve"> ██╔══██║██╔══██╗██║     ██╔══██║██║   ██║   </text>
+    <text x="12" y="92" class="mono" font-size="13" font-weight="700" fill="url(#asciiGrad)" xml:space="preserve"> ██║  ██║██║  ██║╚██████╗██║  ██║██║   ██║   </text>
+    <text x="12" y="110" class="mono" font-size="13" font-weight="700" fill="url(#asciiGrad)" xml:space="preserve"> ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚═╝   ╚═╝   </text>
+    <text x="12" y="140" class="mono" font-size="12" fill="#94A3B8" xml:space="preserve"> ┌──────────────────────────────────────────┐</text>
+    <text x="12" y="158" class="mono" font-size="12" fill="#00F5D4" xml:space="preserve"> │   AI/ML · FINE-TUNING · RAG · SYSTEMS    │</text>
+    <text x="12" y="176" class="mono" font-size="12" fill="#94A3B8" xml:space="preserve"> └──────────────────────────────────────────┘</text>
+  </g>
+
+  <!-- Right Pane: Neofetch System Spec Readout -->
+  <g transform="translate(464, 106)" class="mono" font-size="13.5">
+    <text x="0" y="10" font-weight="700" fill="#00F5D4">archit</text>
+    <text x="52" y="10" fill="#64748B">@</text>
+    <text x="64" y="10" font-weight="700" fill="#A78BFA">architanand8986</text>
+    <text x="0" y="28" fill="#334155">──────────────────────────────────────────────────────────────</text>
+
+    <text x="0" y="52" fill="#38BDF8" font-weight="700">Identity</text>
+    <text x="125" y="52" fill="#E2E8F0">: Archit Anand (He/Him) — Developer &amp; AI/ML Engineer</text>
+
+    <text x="0" y="76" fill="#38BDF8" font-weight="700">Focus</text>
+    <text x="125" y="76" fill="#E2E8F0">: LoRA Fine-Tuning, Conversational RAG, Deep Learning, AutoML</text>
+
+    <text x="0" y="100" fill="#38BDF8" font-weight="700">Languages</text>
+    <text x="125" y="100" fill="#E2E8F0">: Python · C++ · Java · JavaScript · SQL</text>
+
+    <text x="0" y="124" fill="#38BDF8" font-weight="700">ML / GenAI</text>
+    <text x="125" y="124" fill="#E2E8F0">: PyTorch · Transformers · PEFT/LoRA · LangChain · scikit-learn</text>
+
+    <text x="0" y="148" fill="#38BDF8" font-weight="700">Data &amp; Cloud</text>
+    <text x="125" y="148" fill="#E2E8F0">: ChromaDB · FAISS · Groq LPU · Docker · Kubernetes · Django · React</text>
+
+    <text x="0" y="172" fill="#38BDF8" font-weight="700">Highlights</text>
+    <text x="125" y="172" fill="#00F5D4">: T5+LoRA (ROUGE-1 34.02) · CIFAR CNN (83%) · MNIST CNN (98%)</text>
+
+    <text x="0" y="196" fill="#38BDF8" font-weight="700">LinkedIn</text>
+    <text x="125" y="196" fill="#A78BFA">: linkedin.com/in/archit-anand8986</text>
+
+    <!-- Color Palette Swatches -->
+    <g transform="translate(0, 210)">
+      <rect x="0" y="0" width="22" height="10" rx="2" fill="#0F172A" />
+      <rect x="26" y="0" width="22" height="10" rx="2" fill="#00F5D4" />
+      <rect x="52" y="0" width="22" height="10" rx="2" fill="#38BDF8" />
+      <rect x="78" y="0" width="22" height="10" rx="2" fill="#A78BFA" />
+      <rect x="104" y="0" width="22" height="10" rx="2" fill="#F472B6" />
+      <rect x="130" y="0" width="22" height="10" rx="2" fill="#FBBF24" />
+      <rect x="156" y="0" width="22" height="10" rx="2" fill="#34D399" />
+      <rect x="182" y="0" width="22" height="10" rx="2" fill="#E2E8F0" />
+    </g>
+  </g>
+
+  <!-- Active Bottom Prompt -->
+  <text x="30" y="330" class="mono" font-size="13" fill="#00F5D4">archit@ml-lab</text>
+  <text x="134" y="330" class="mono" font-size="13" fill="#64748B">:</text>
+  <text x="144" y="330" class="mono" font-size="13" fill="#A78BFA">~/profile</text>
+  <text x="218" y="330" class="mono" font-size="13" fill="#64748B">$</text>
+  <text x="234" y="330" class="mono" font-size="13" fill="#94A3B8">awaiting_collaboration --open-source --ai-ml</text>
+  <rect x="592" y="317" width="9" height="16" fill="#00F5D4" class="cursor" />
+</svg>

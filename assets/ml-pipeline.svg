@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Archit Anand ML and Fine-Tuning Architecture Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0D1425" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="conduit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <filter id="pipeGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .flow-line {
+        stroke-dasharray: 8 8;
+        animation: dashMove 1.8s linear infinite;
+      }
+      @keyframes dashMove {
+        to { stroke-dashoffset: -32; }
+      }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="204" rx="16" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.4" />
+  <text x="32" y="34" class="mono" font-size="11.5" fill="#64748B" letter-spacing="1.4">END-TO-END AI/ML &amp; FINE-TUNING ARCHITECTURE</text>
+  <text x="1168" y="34" text-anchor="end" class="mono" font-size="11" fill="#00F5D4">STREAMING_PIPELINE :: ACTIVE</text>
+
+  <!-- Connecting Conduit Lines -->
+  <line x1="220" y1="118" x2="262" y2="118" stroke="url(#conduit)" stroke-width="2.5" class="flow-line" />
+  <line x1="448" y1="118" x2="490" y2="118" stroke="url(#conduit)" stroke-width="2.5" class="flow-line" />
+  <line x1="676" y1="118" x2="718" y2="118" stroke="url(#conduit)" stroke-width="2.5" class="flow-line" />
+  <line x1="904" y1="118" x2="946" y2="118" stroke="url(#conduit)" stroke-width="2.5" class="flow-line" />
+
+  <!-- Continuous Photon Packet Across All Stages -->
+  <circle cy="118" r="4" fill="#00F5D4" filter="url(#pipeGlow)">
+    <animate attributeName="cx" values="120;1080" dur="4.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Stage 1 -->
+  <g transform="translate(34, 58)">
+    <rect x="0" y="0" width="186" height="122" rx="12" fill="#0B1324" stroke="#00F5D4" stroke-opacity="0.6" stroke-width="1.4" />
+    <text x="14" y="24" class="mono" font-size="10.5" fill="#00F5D4">01 // DATA &amp; PREP</text>
+    <text x="14" y="50" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Ingest &amp; Augment</text>
+    <text x="14" y="74" class="mono" font-size="11.5" fill="#94A3B8">• Multi-PDF / Datasets</text>
+    <text x="14" y="92" class="mono" font-size="11.5" fill="#94A3B8">• TrivialAugmentWide</text>
+    <text x="14" y="110" class="mono" font-size="11.5" fill="#94A3B8">• Chunking &amp; Tokens</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(262, 58)">
+    <rect x="0" y="0" width="186" height="122" rx="12" fill="#0D1528" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.4" />
+    <text x="14" y="24" class="mono" font-size="10.5" fill="#38BDF8">02 // ADAPTATION</text>
+    <text x="14" y="50" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">LoRA &amp; Embeddings</text>
+    <text x="14" y="74" class="mono" font-size="11.5" fill="#94A3B8">• T5-small + PEFT/LoRA</text>
+    <text x="14" y="92" class="mono" font-size="11.5" fill="#94A3B8">• SentenceTransformers</text>
+    <text x="14" y="110" class="mono" font-size="11.5" fill="#94A3B8">• Custom PyTorch CNNs</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(490, 58)">
+    <rect x="0" y="0" width="186" height="122" rx="12" fill="#12142B" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.4" />
+    <text x="14" y="24" class="mono" font-size="10.5" fill="#A78BFA">03 // RETRIEVE &amp; FIT</text>
+    <text x="14" y="50" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Vector DB &amp; Train</text>
+    <text x="14" y="74" class="mono" font-size="11.5" fill="#94A3B8">• ChromaDB &amp; FAISS</text>
+    <text x="14" y="92" class="mono" font-size="11.5" fill="#94A3B8">• ReduceLROnPlateau</text>
+    <text x="14" y="110" class="mono" font-size="11.5" fill="#94A3B8">• Early Stopping</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(718, 58)">
+    <rect x="0" y="0" width="186" height="122" rx="12" fill="#151328" stroke="#F472B6" stroke-opacity="0.6" stroke-width="1.4" />
+    <text x="14" y="24" class="mono" font-size="10.5" fill="#F472B6">04 // EVAL &amp; INFER</text>
+    <text x="14" y="50" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Benchmark &amp; Serve</text>
+    <text x="14" y="74" class="mono" font-size="11.5" fill="#94A3B8">• ROUGE 1/2/L Metrics</text>
+    <text x="14" y="92" class="mono" font-size="11.5" fill="#94A3B8">• Groq LPU (Llama3)</text>
+    <text x="14" y="110" class="mono" font-size="11.5" fill="#94A3B8">• Confusion Matrices</text>
+  </g>
+
+  <!-- Stage 5 -->
+  <g transform="translate(946, 58)">
+    <rect x="0" y="0" width="218" height="122" rx="12" fill="#0B1926" stroke="#00F5D4" stroke-opacity="0.7" stroke-width="1.4" />
+    <text x="14" y="24" class="mono" font-size="10.5" fill="#00F5D4">05 // SHIP &amp; SCALE</text>
+    <text x="14" y="50" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Production Apps</text>
+    <text x="14" y="74" class="mono" font-size="11.5" fill="#94A3B8">• Streamlit &amp; Django</text>
+    <text x="14" y="92" class="mono" font-size="11.5" fill="#94A3B8">• React + Vite + Vercel</text>
+    <text x="14" y="110" class="mono" font-size="11.5" fill="#94A3B8">• Docker + Kubernetes</text>
+  </g>
+</svg>

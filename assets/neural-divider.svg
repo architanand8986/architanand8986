@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Animated Neural Divider">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00F5D4" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+    <filter id="divGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <line x1="20" y1="18" x2="1180" y2="18" stroke="url(#lineGrad)" stroke-width="1.6" />
+  <path d="M 480 18 L 540 18 L 556 10 L 644 10 L 660 18 L 720 18" fill="none" stroke="#00F5D4" stroke-width="1.2" opacity="0.55" />
+  <path d="M 480 18 L 540 18 L 556 26 L 644 26 L 660 18 L 720 18" fill="none" stroke="#A78BFA" stroke-width="1.2" opacity="0.55" />
+
+  <!-- Traveling Photons -->
+  <circle cy="18" r="3.2" fill="#00F5D4" filter="url(#divGlow)">
+    <animate attributeName="cx" values="60;1140;60" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cy="18" r="2.8" fill="#A78BFA" filter="url(#divGlow)">
+    <animate attributeName="cx" values="1140;60;1140" dur="6.5s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Center Core Diamond -->
+  <polygon points="600,8 610,18 600,28 590,18" fill="#0B1120" stroke="#00F5D4" stroke-width="1.8" filter="url(#divGlow)">
+    <animateTransform attributeName="transform" type="rotate" from="0 600 18" to="360 600 18" dur="12s" repeatCount="indefinite" />
+  </polygon>
+</svg>
